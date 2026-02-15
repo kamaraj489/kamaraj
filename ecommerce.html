@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NigWin Village Natural Resources</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background-image: url('https://i.pinimg.com/originals/a7/63/12/a763125c1d63a35a1a89fa734f24e498.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+        }
+        /* Top Bar */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-bottom: 1px solid #ddd;
+        }
+        .top-bar .brand-name {
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .top-bar .contact-info,
+        .top-bar .cart {
+            font-size: 1.1em;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero-section h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #00563f; /* Dark green */
+        }
+        .hero-section .sub-line {
+            font-size: 1.5em;
+            font-style: italic;
+            margin: 10px 0 30px;
+            color: #333;
+        }
+        .hero-section .buy-now-btn {
+            background-color: #ff8c00; /* Dark orange */
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            transition: background-color 0.3s;
+        }
+        .hero-section .buy-now-btn:hover {
+            background-color: #e67e00;
+        }
+
+        /* Sections */
+        .section {
+            padding: 40px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2em;
+            color: #00563f;
+        }
+
+        /* Why Our Oil Section */
+        .trust-section {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+        .trust-item {
+            flex-basis: 45%;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+        }
+
+        /* Product Section */
+        .product-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .product-image {
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        .product-details {
+            text-align: left;
+        }
+        .product-details .product-name {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .product-details .price {
+            font-size: 1.5em;
+            color: #ff8c00;
+            margin-bottom: 15px;
+        }
+        .product-details .quantity,
+        .product-details .add-to-cart-btn {
+            margin-bottom: 15px;
+        }
+        .product-details .add-to-cart-btn {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+        }
+        .product-details .add-to-cart-btn:hover {
+            background-color: #218838;
+        }
+
+
+        /* How It's Made Section */
+        .how-its-made-section ul {
+            list-style-type: '🌿';
+            padding-left: 30px;
+        }
+        .how-its-made-section li {
+            padding-left: 10px;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        /* Customer Reviews Section */
+        .reviews-section {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .review {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            flex-basis: 45%;
+            font-style: italic;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .footer-section {
+            flex-basis: 45%;
+            text-align: left;
+        }
+        .footer-section h3 {
+            border-bottom: 2px solid #ff8c00;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .footer-section p, .footer-section ul {
+            line-height: 1.6;
+        }
+        .footer-section ul {
+            list-style-position: inside;
+            padding-left: 0;
+        }
+
+        @media (max-width: 768px) {
+            .trust-item, .footer-section, .review {
+                flex-basis: 100%;
+            }
+            .hero-section h1 {
+                font-size: 2.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="brand-name">NigWin village natural resources</div>
+            <div class="contact-info">📞 9524522620</div>
+            <div class="cart">🛒 Cart</div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1>“Pure Village Coconut Oil – Chemical Free”</h1>
+            <p class="sub-line">Cold Pressed | Direct from Farmers</p>
+            <a href="#product" class="buy-now-btn">Buy Now</a>
+        </section>
+
+        <!-- Why Our Oil (Trust Section) -->
+        <section class="section">
+            <h2>Why Our Oil</h2>
+            <div class="trust-section">
+                <div class="trust-item">✔️ 100% Natural</div>
+                <div class="trust-item">✔️ Cold Pressed (Wood Pressed)</div>
+                <div class="trust-item">✔️ No Chemicals</div>
+                <div class="trust-item">✔️ Village Sourced</div>
+            </div>
+        </section>
+
+        <!-- Product Section -->
+        <section id="product" class="section">
+            <h2>Our Product</h2>
+            <div class="product-section">
+                <img src="https://via.placeholder.com/300" alt="Pure Coconut Oil" class="product-image">
+                <div class="product-details">
+                    <h3 class="product-name">Pure Coconut Oil</h3>
+                    <p class="price">Starting from ₹250</p>
+                    <div class="quantity">
+                        <label for="quantity-select">Quantity:</label>
+                        <select id="quantity-select">
+                            <option value="250ml">250ml</option>
+                            <option value="500ml">500ml</option>
+                            <option value="1l">1L</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It’s Made Section -->
+        <section class="section how-its-made-section">
+            <h2>How It’s Made</h2>
+            <ul>
+                <li>Sourced from the finest village coconuts.</li>
+                <li>Extracted using traditional cold press methods.</li>
+                <li>Absolutely no heat or chemicals involved in the process.</li>
+            </ul>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="section">
+            <h2>Customer Reviews</h2>
+            <div class="reviews-section">
+                <div class="review">
+                    <p>"Good aroma, real taste. You can feel the purity in every drop."</p>
+                    <strong>- A satisfied customer</strong>
+                </div>
+                <div class="review">
+                    <p>"Finally, a pure village oil that reminds me of my hometown. Highly recommended."</p>
+                    <strong>- Another happy customer</strong>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="footer-section about-us">
+                <h3>About Us</h3>
+                <p>We are committed to bringing <strong>pure, traditional, and organic oils</strong> straight from our villages to your home. Our journey began with a simple belief — <strong>healthy food starts with natural farming and honest preparation</strong>.</p>
+                <p>All our products, including <strong>coconut oil, gingelly (sesame) oil, and groundnut oil</strong>, are prepared using <strong>traditional village methods</strong>. We source raw materials directly from local farmers who follow <strong>organic and chemical-free farming practices</strong>. No shortcuts, no artificial additives, and no compromises on quality.</p>
+                 <p>Our oils are extracted using <strong>cold-pressed (wood-pressed) techniques</strong>, which help retain natural nutrients, aroma, and taste. This ensures you receive oil that is not only flavorful but also beneficial for everyday cooking, health, and wellness.</p>
+                <p>By choosing our products, you are:</p>
+                <ul>
+                    <li>Supporting <strong>village farmers and rural livelihoods</strong></li>
+                    <li>Choosing <strong>pure, unadulterated, and naturally processed oils</strong></li>
+                    <li>Taking a step towards a <strong>healthier and sustainable lifestyle</strong></li>
+                </ul>
+                <p>We believe in transparency, quality, and tradition. From farm to bottle, every step is carefully monitored to deliver <strong>authentic village goodness</strong> you can trust.</p>
+                <p><strong>Pure. Traditional. Organic. From Our Village to Your Home.</strong></p>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact</h3>
+                <p><strong>Phone / WhatsApp:</strong> 9524522620</p>
+                <p><strong>Email:</strong> kamaraj489@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
